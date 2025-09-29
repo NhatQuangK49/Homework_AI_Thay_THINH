@@ -172,7 +172,7 @@ class CurrencyRecognitionApp(QWidget):
         """Tải mô hình và khởi tạo LabelEncoder."""
         try:
             print("Đang tải mô hình nhận diện tiền tệ...")
-            self.model = load_model('nhan_dien_tien.h5')
+            self.model = load_model('nhan_dien_tien_cnn.h5')
             print("Mô hình đã được tải thành công.")
 
             print("Đang chuẩn bị LabelEncoder cho tiền tệ...")
